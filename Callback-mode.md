@@ -6,4 +6,5 @@ void BUB_Draw();
 void BUB_Update();
 void BUB_KeyPressed(string name,int code);
 void BUB_KeyReleased(string name,int code);
+void BUB_MousePressed(string button,int x, int y); // button could be "Left", "Right" or "Center"
 ~~~
